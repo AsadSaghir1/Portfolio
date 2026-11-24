@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asad Saghir — AI Filmmaker &amp; Creative Director</title>
+<meta name="description" content="Portfolio of Asad Saghir: AI commercials, AI drama, 3D animated series, reels, music videos and AI visualisation, produced end to end.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0c; --bg2:#111115; --card:#16161b; --line:rgba(255,255,255,.08);
+  --text:#f3f1ec; --muted:#9b9aa3; --accent:#f2b544; --accent2:#ff6a3d;
+  --r:18px; --display:'Syne',sans-serif; --body:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+svg{width:1em;height:1em;fill:currentColor}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.scrolled{background:rgba(10,10,12,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:.02em}
+.logo b{color:var(--accent)}
+.links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+.links a{transition:color .2s}.links a:hover,.links a.on{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;background:var(--accent);color:#141008;font-weight:700;font-size:14px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px var(--accent)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.2)}
+.btn.ghost:hover{border-color:var(--text);box-shadow:none}
+.btn.small{padding:10px 18px;font-size:13px}
+@media(max-width:860px){.links{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(56px,9vw,128px);line-height:.88;letter-spacing:-.03em;margin:22px 0 22px}
+h1 span{display:block}
+h1 .o{-webkit-text-stroke:1.5px var(--text);color:transparent}
+.role{font-size:clamp(16px,1.6vw,20px);color:var(--text);font-weight:600}
+.role em{font-style:normal;color:var(--accent)}
+.lead{color:var(--muted);max-width:520px;margin:16px 0 30px;font-size:16px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:34px;margin-top:46px;padding-top:28px;border-top:1px solid var(--line);width:fit-content}
+.stat b{display:block;font-family:var(--display);font-size:34px;line-height:1;font-weight:800}
+.stat b i{font-style:normal;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.collage{position:relative;height:640px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+.col{display:flex;flex-direction:column;gap:14px;animation:drift 26s linear infinite}
+.col:nth-child(2){animation-direction:reverse;animation-duration:30s}
+.col:nth-child(3){animation-duration:34s}
+.col div{border-radius:14px;overflow:hidden;flex:none;border:1px solid var(--line)}
+.col .l{aspect-ratio:16/10}.col .v{aspect-ratio:9/15}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.hero-glow{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(242,181,68,.16),transparent 65%);top:-200px;left:-200px;pointer-events:none}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr}.collage{height:420px}.stats{grid-template-columns:repeat(2,auto)}}
+@media (prefers-reduced-motion:reduce){.col,.marquee-track{animation:none}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--bg2)}
+.marquee-track{display:flex;gap:34px;width:max-content;animation:slide 40s linear infinite;align-items:center}
+.marquee span{font-family:var(--display);font-weight:700;font-size:22px;color:#cfccc4;white-space:nowrap}
+.marquee i{color:var(--accent);font-style:normal;font-size:14px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section.block{padding:110px 0 30px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+.num{font-family:var(--display);color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.2em}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(40px,6vw,76px);line-height:.95;letter-spacing:-.025em;margin-top:10px}
+.sec-head p{max-width:420px;color:var(--muted)}
+.sub-head{display:flex;justify-content:space-between;align-items:baseline;margin:70px 0 22px;gap:20px;flex-wrap:wrap}
+.sub-head h3{font-family:var(--display);font-size:28px;font-weight:700}
+.sub-head h3 small{display:block;font-family:var(--body);font-size:14px;color:var(--muted);font-weight:500;margin-top:4px}
+.sub-head a{font-size:14px;color:var(--accent);display:inline-flex;gap:6px;align-items:center}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.thumb{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.thumb img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s}
+.card:hover .thumb img,.ep:hover .thumb img{transform:scale(1.06);filter:brightness(.8)}
+.play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.3);font-size:22px;opacity:0;transform:scale(.8);transition:.35s}
+.play svg{margin-left:3px}
+.card:hover .play,.ep:hover .play,.reel:hover .play,.feature:hover .play{opacity:1;transform:scale(1)}
+.play.big{width:84px;height:84px;margin:-42px 0 0 -42px;font-size:30px;opacity:1;transform:none;background:var(--accent);color:#141008;border:0}
+.chip{position:absolute;left:12px;top:12px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(10,10,12,.7);backdrop-filter:blur(6px);border:1px solid var(--line)}
+.meta{padding:16px 4px 0}
+.brand{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.meta h3{font-family:var(--display);font-size:21px;font-weight:700;line-height:1.2;margin:6px 0 6px}
+.src{font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:6px;transition:color .2s}
+.card:hover .src{color:var(--text)}
+
+/* feature */
+.feature{position:relative;display:block;border-radius:24px;overflow:hidden;aspect-ratio:21/9;margin-bottom:44px;border:1px solid var(--line)}
+.feature img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.feature:hover img{transform:scale(1.04)}
+.feature-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,12,.92) 0%,rgba(10,10,12,.55) 42%,transparent 70%)}
+.feature .play.big{left:auto;right:9%;top:50%}
+.feature-copy{position:absolute;left:5%;top:50%;transform:translateY(-50%);max-width:440px}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.feature-copy h3{font-family:var(--display);font-size:clamp(30px,4vw,54px);line-height:1;font-weight:800;margin:12px 0 14px}
+.feature-copy h3 em{font-style:normal;display:block;color:var(--muted)}
+.feature-copy p{color:#cfccc4;margin-bottom:22px;font-size:15px}
+@media(max-width:760px){.feature{aspect-ratio:4/5}.feature-shade{background:linear-gradient(0deg,rgba(10,10,12,.95) 15%,rgba(10,10,12,.4) 60%,transparent)}.feature-copy{top:auto;bottom:6%;transform:none;right:5%}.feature .play.big{top:22%;right:50%;margin-right:-42px}}
+
+/* drama */
+.drama{display:grid;grid-template-columns:1.35fr 1fr;gap:22px;align-items:stretch}
+.drama-main{position:relative;border-radius:24px;overflow:hidden;min-height:440px;border:1px solid var(--line)}
+.drama-main .feature-shade{background:linear-gradient(0deg,rgba(10,10,12,.95) 0%,rgba(10,10,12,.3) 45%,transparent 75%)}
+.drama-main .copy{position:absolute;left:28px;right:28px;bottom:26px}
+.drama-main h3{font-family:var(--display);font-size:clamp(30px,3.6vw,48px);font-weight:800;line-height:1;margin:10px 0 10px}
+.drama-main p{color:#cfccc4;max-width:520px;font-size:15px}
+.drama-main .play.big{top:42%}
+.drama-side{display:flex;flex-direction:column;gap:14px}
+.frames{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.frames div,.sheets div{border-radius:14px;overflow:hidden;aspect-ratio:16/9;border:1px solid var(--line)}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:6px}
+.sheets{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sheets div{background:#fff}
+.sheets img{object-fit:contain}
+@media(max-width:900px){.drama{grid-template-columns:1fr}}
+
+.saga{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--card);margin-top:22px}
+.saga .pics{display:grid;grid-template-rows:1fr 1fr;gap:2px}
+.saga .pics div{overflow:hidden;aspect-ratio:16/9}
+.saga .pics img{transition:transform .8s}
+.saga:hover .pics img{transform:scale(1.05)}
+.saga .txt{padding:44px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.saga h3{font-family:var(--display);font-size:clamp(28px,3vw,42px);font-weight:800;line-height:1.02}
+.saga p{color:var(--muted)}
+@media(max-width:800px){.saga{grid-template-columns:1fr}.saga .txt{padding:28px}}
+
+/* ZAN row */
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,30%);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:#333 transparent}
+.row::-webkit-scrollbar{height:6px}.row::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+.ep{scroll-snap-align:start}
+.ep h4{font-family:var(--display);font-size:19px;font-weight:700;margin-top:14px}
+.ep p{font-size:13px;color:var(--muted)}
+.epn{position:absolute;left:12px;bottom:12px;font-family:var(--display);font-weight:800;font-size:13px;padding:6px 10px;border-radius:8px;background:var(--accent);color:#141008}
+.row-hint{display:flex;gap:8px}
+.row-hint button{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:none;color:var(--text);cursor:pointer;font-size:18px;transition:.2s}
+.row-hint button:hover{background:var(--text);color:var(--bg)}
+
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+@media(max-width:1100px){.reels{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.reels{grid-template-columns:repeat(2,1fr);gap:12px}}
+.reel{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.reel:nth-child(even){transform:translateY(34px)}
+.reel:hover{transform:translateY(-6px)}
+.reel:nth-child(even):hover{transform:translateY(28px)}
+.reel img{transition:transform .8s}
+.reel:hover img{transform:scale(1.06)}
+.reel-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 45%)}
+.reel-copy{position:absolute;left:14px;right:14px;bottom:14px}
+.reel-copy h4{font-family:var(--display);font-size:16px;font-weight:700;line-height:1.15;margin-top:3px}
+.reel::after{content:"";position:absolute;top:10px;left:50%;width:34%;height:5px;margin-left:-17%;border-radius:3px;background:rgba(255,255,255,.25)}
+@media(max-width:560px){.reel:nth-child(even){transform:none}.reel:nth-child(even):hover{transform:translateY(-6px)}}
+
+/* more bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+.tile{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.tile.wide{grid-column:span 2;grid-row:span 2}
+.tile.tall{grid-row:span 2}
+.tile.w2{grid-column:span 2}
+.tile.pos-top img{object-position:center 30%}
+.tile.pos-right img{object-position:center 22%}
+.tile img{transition:transform .8s}
+.tile:hover img{transform:scale(1.06)}
+.tile-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 55%)}
+.tile-copy{position:absolute;left:18px;right:18px;bottom:16px}
+.tile-copy h4{font-family:var(--display);font-size:19px;font-weight:700}
+.tile-copy p{font-size:13px;color:#cfccc4;display:flex;align-items:center;gap:6px}
+@media(max-width:900px){.bento{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}}
+@media(max-width:520px){.bento{grid-template-columns:1fr}.tile.wide,.tile.tall,.tile.w2{grid-column:auto;grid-row:span 1}}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{padding:28px;border-radius:20px;background:var(--card);border:1px solid var(--line);transition:border-color .3s,transform .3s}
+.step:hover{border-color:rgba(242,181,68,.45);transform:translateY(-4px)}
+.step b{font-family:var(--display);font-size:13px;color:var(--accent);letter-spacing:.16em}
+.step h4{font-family:var(--display);font-size:22px;margin:16px 0 8px}
+.step p{color:var(--muted);font-size:14px}
+@media(max-width:900px){.process{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.process{grid-template-columns:1fr}}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tools span{padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-size:13px;color:#cfccc4;background:var(--bg2)}
+
+/* contact */
+.contact{margin:120px 0 0;padding:100px 0 60px;border-top:1px solid var(--line);position:relative;overflow:hidden;text-align:center}
+.contact .hero-glow{left:50%;top:-300px;margin-left:-350px}
+.contact h2{font-size:clamp(48px,9vw,120px)}
+.contact h2 span{color:var(--accent)}
+.contact p{color:var(--muted);max-width:560px;margin:22px auto 34px}
+.mail{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
+.mail code{font-family:var(--display);font-size:clamp(20px,2.6vw,30px);font-weight:700;padding:14px 26px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.socials{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.socials a{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;transition:.2s}
+.socials a:hover{border-color:var(--accent);color:var(--accent)}
+footer{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;padding:30px 0 40px;border-top:1px solid var(--line);margin-top:70px;flex-wrap:wrap;gap:10px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reel.reveal.in:nth-child(even){transform:translateY(34px)}
+@media(max-width:560px){.reel.reveal.in:nth-child(even){transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap nav-in">
+  <a class="logo" href="#top">ASAD<b>.</b>SAGHIR</a>
+  <div class="links">
+    <a href="#commercials">Commercials</a><a href="#stories">Stories</a><a href="#reels">Reels</a><a href="#music">Music Videos</a><a href="#more">AI &amp; 3D</a>
+  </div>
+  <a class="btn small" href="#contact">Let's talk</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="hero-glow"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Available for new projects</span>
+      <h1><span>ASAD</span><span class="o">SAGHIR</span></h1>
+      <p class="role">AI Filmmaker · <em>Commercials, Drama &amp; Animation</em></p>
+      <p class="lead">I make complete productions end to end with an AI-driven pipeline: concept, script, characters, animation, voice, sound and final edit. Brand commercials for Hamdard, Faysal Bank, Ahmed Foods and Safajal, cinematic AI drama, and ZAN Ki Duniya, a 3D animated kids series.</p>
+      <div class="cta"><a class="btn" href="#commercials">View my work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn ghost" href="#contact">Get in touch</a></div>
+      <div class="stats">
+        <div class="stat"><b>20<i>+</i></b><span>Brand films</span></div>
+        <div class="stat"><b>7</b><span>Series episodes</span></div>
+        <div class="stat"><b>7</b><span>Music videos</span></div>
+        <div class="stat"><b>3</b><span>YouTube channels</span></div>
+      </div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <div class="col"><div class="l"><img src="img/c-bear.webp" alt=""></div><div class="v"><img src="img/r-darc2.webp" alt=""></div><div class="l"><img src="img/c-stillmans.webp" alt=""></div><div class="l"><img src="img/c-bear.webp" alt=""></div><div class="v"><img src="img/r-darc2.webp" alt=""></div><div class="l"><img src="img/c-stillmans.webp" alt=""></div></div>
+      <div class="col"><div class="v"><img src="img/r-proone.webp" alt=""></div><div class="l"><img src="img/s-drama4.webp" alt=""></div><div class="l"><img src="img/s-arrow1.webp" alt=""></div><div class="v"><img src="img/r-proone.webp" alt=""></div><div class="l"><img src="img/s-drama4.webp" alt=""></div><div class="l"><img src="img/s-arrow1.webp" alt=""></div></div>
+      <div class="col"><div class="l"><img src="img/c-labbaik.webp" alt=""></div><div class="l"><img src="img/s-zan7.webp" alt=""></div><div class="v"><img src="img/r-clothing.webp" alt=""></div><div class="l"><img src="img/c-tandoori.webp" alt=""></div><div class="l"><img src="img/c-labbaik.webp" alt=""></div><div class="l"><img src="img/s-zan7.webp" alt=""></div><div class="v"><img src="img/r-clothing.webp" alt=""></div><div class="l"><img src="img/c-tandoori.webp" alt=""></div></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee"><div class="marquee-track"><span>Hamdard Pakistan</span><i>✦</i><span>Faysal Bank</span><i>✦</i><span>EVA</span><i>✦</i><span>Gatay Chalo</span><i>✦</i><span>Ahmed Foods</span><i>✦</i><span>La Labbaik</span><i>✦</i><span>Stillman&#x27;s</span><i>✦</i><span>Safajal</span><i>✦</i><span>Darc</span><i>✦</i><span>Proone</span><i>✦</i><span>Samrina</span><i>✦</i><span>Luckyone</span><i>✦</i><span>Padel Fix</span><i>✦</i><span>Hamdard Pakistan</span><i>✦</i><span>Faysal Bank</span><i>✦</i><span>EVA</span><i>✦</i><span>Gatay Chalo</span><i>✦</i><span>Ahmed Foods</span><i>✦</i><span>La Labbaik</span><i>✦</i><span>Stillman&#x27;s</span><i>✦</i><span>Safajal</span><i>✦</i><span>Darc</span><i>✦</i><span>Proone</span><i>✦</i><span>Samrina</span><i>✦</i><span>Luckyone</span><i>✦</i><span>Padel Fix</span><i>✦</i></div></div>
+
+<main class="wrap">
+
+  <section class="block" id="commercials">
+    <div class="sec-head reveal">
+      <div><span class="num">01 — COMMERCIALS</span><h2>Commercials &amp;<br>brand films</h2></div>
+      <p>Digital video commercials and campaign films for leading brands. Product-true visuals, real emotion, and every frame produced end to end.</p>
+    </div>
+    <a class="feature reveal" href="https://youtu.be/Rn_7psjlD_M" target="_blank" rel="noopener">
+  <img src="img/c-bear.webp" alt="Safajal Polar Bear ad">
+  <div class="feature-shade"></div>
+  <span class="play big"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+  <div class="feature-copy"><span class="kicker">Featured commercial</span><h3>Safajal <em>Polar Bear Ad</em></h3><p>A fully AI-produced hero film for Safajal water: two polar bears, one bottle, and a cold that you can almost feel. Concept, character design, animation and final edit.</p><span class="btn small">Watch on YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+    <div class="grid">
+<a class="card reveal" href="https://youtu.be/mE_ouybhiJA" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-safajal.webp" alt="Safajal — Campaign Ad" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">DVC</span></div>
+  <div class="meta"><span class="brand">Safajal</span><h3>Campaign Ad</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://youtu.be/TQlk0_7BC4w" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-labbaik.webp" alt="La Labbaik — Cooking Oil Commercial" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">DVC</span></div>
+  <div class="meta"><span class="brand">La Labbaik</span><h3>Cooking Oil Commercial</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://youtu.be/TSDkykfzaZs" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-oil.webp" alt="Cooking Oil — Family Commercial" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">DVC</span></div>
+  <div class="meta"><span class="brand">Cooking Oil</span><h3>Family Commercial</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://youtu.be/MlFPXcxPud8" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-stillmans.webp" alt="Stillman&#x27;s — Soft Cream Ad" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">DVC</span></div>
+  <div class="meta"><span class="brand">Stillman&#x27;s</span><h3>Soft Cream Ad</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://youtu.be/Vb18lHX-Z2k" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-tandoori.webp" alt="Ahmed Foods — Chicken Tandoori Masala" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">Food DVC</span></div>
+  <div class="meta"><span class="brand">Ahmed Foods</span><h3>Chicken Tandoori Masala</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://youtu.be/OzF6iFuZRGk" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-chinese.webp" alt="Ahmed Foods — Chinese Sauces Ad" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">Food DVC</span></div>
+  <div class="meta"><span class="brand">Ahmed Foods</span><h3>Chinese Sauces Ad</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://youtu.be/w_o9O4AkFbI" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-pickle.webp" alt="Ahmed Foods — Chunky Pickle Ad" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">Food DVC</span></div>
+  <div class="meta"><span class="brand">Ahmed Foods</span><h3>Chunky Pickle Ad</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=MGiZP_9lcrI" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-hamdard.webp" alt="Hamdard Pakistan — Brand Biography Film" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">Long-form brand story</span></div>
+  <div class="meta"><span class="brand">Hamdard Pakistan</span><h3>Brand Biography Film</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=4xB8AB93lhU" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-moringa.webp" alt="Hamdard Pakistan — Moringa DVC" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">DVC</span></div>
+  <div class="meta"><span class="brand">Hamdard Pakistan</span><h3>Moringa DVC</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://www.behance.net/gallery/251122403/bazuri-hamdard" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-bazuri.webp" alt="Hamdard Pakistan — Sharbat-e-Bazuri Campaign" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">Campaign case study</span></div>
+  <div class="meta"><span class="brand">Hamdard Pakistan</span><h3>Sharbat-e-Bazuri Campaign</h3><span class="src">Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=3CPiaaLtfPs" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-eva2.webp" alt="EVA × Gatay Chalo — Season 2 DVC" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">Campaign film</span></div>
+  <div class="meta"><span class="brand">EVA × Gatay Chalo</span><h3>Season 2 DVC</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=mjVV7lpu07A" target="_blank" rel="noopener">
+  <div class="thumb"><img src="img/c-eva.webp" alt="EVA × Gatay Chalo — Season 2 Campaign Film" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="chip">Campaign film</span></div>
+  <div class="meta"><span class="brand">EVA × Gatay Chalo</span><h3>Season 2 Campaign Film</h3><span class="src">YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+</a>
+    </div>
+  </section>
+
+  <section class="block" id="stories">
+    <div class="sec-head reveal">
+      <div><span class="num">02 — STORIES</span><h2>AI drama &amp;<br>storytelling</h2></div>
+      <p>Cinematic, photoreal AI drama with locked character continuity, a 3D animated kids series, and historical storytelling in Urdu.</p>
+    </div>
+
+    <div class="drama">
+      <a class="drama-main reveal" href="https://www.behance.net/gallery/254772085/Salauddin-AI-generated-realistic-Drama-EP-1" target="_blank" rel="noopener">
+        <img src="img/s-drama2.webp" alt="Salauddin AI drama, rider before the army">
+        <div class="feature-shade"></div>
+        <span class="play big"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+        <div class="copy"><span class="kicker">Featured · AI realistic drama</span><h3>Salauddin — Episode 1</h3><p>A photoreal historical drama made entirely with AI. Armies, battlefields and intimate character moments, with every actor kept consistent from shot to shot.</p></div>
+      </a>
+      <div class="drama-side reveal">
+        <div class="frames">
+          <div><img src="img/s-drama4.webp" alt="Salauddin drama still, two characters" loading="lazy"></div>
+          <div><img src="img/s-drama3.webp" alt="Salauddin drama still, night street" loading="lazy"></div>
+          <div><img src="img/s-drama5.webp" alt="Salauddin drama still, father with baby" loading="lazy"></div>
+        </div>
+        <span class="label">Behind the frames · character sheets</span>
+        <div class="sheets">
+          <div><img src="img/s-sheet1.webp" alt="Character sheet in armour" loading="lazy"></div>
+          <div><img src="img/s-sheet2.webp" alt="Character sheet in tunic" loading="lazy"></div>
+        </div>
+        <a class="btn ghost small" style="align-self:flex-start;margin-top:4px" href="https://www.behance.net/gallery/254772085/Salauddin-AI-generated-realistic-Drama-EP-1" target="_blank" rel="noopener">Watch on Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+
+    <a class="saga reveal" href="https://youtu.be/1Ex-TskpsUs" target="_blank" rel="noopener">
+      <div class="pics"><div><img src="img/s-arrow1.webp" alt="The Saga of Arrow-Odd, the seeress" loading="lazy"></div><div><img src="img/s-arrow2.webp" alt="The Saga of Arrow-Odd, candlelit prophecy" loading="lazy"></div></div>
+      <div class="txt"><span class="kicker">AI short film</span><h3>The Saga of Arrow-Odd</h3><p>A dark Norse legend told as a cinematic AI short: a seeress, a prophecy and the hero it follows. Moody candlelight, film grain and real texture on every face.</p><span class="btn small" style="align-self:flex-start">Watch on YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+    </a>
+
+    <div class="sub-head reveal">
+      <h3>ZAN Ki Duniya<small>Flagship 3D animated Pakistani kids adventure series · written, animated, voiced and edited end to end</small></h3>
+      <div class="row-hint"><button type="button" data-dir="-1" aria-label="Previous episodes">←</button><button type="button" data-dir="1" aria-label="Next episodes">→</button></div>
+    </div>
+    <div class="row" id="zanrow">
+<a class="ep reveal" href="https://www.youtube.com/watch?v=JyJSlMhfD_M" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-zan1.webp" alt="ZAN Ki Duniya EP 01 Cricket Match" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="epn">EP 01</span></div><h4>Cricket Match</h4><p>Ball Ka Raaz · YouTube</p></a>
+<a class="ep reveal" href="https://www.youtube.com/watch?v=aWD1ijb-S_s" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-zan2.webp" alt="ZAN Ki Duniya EP 02 Mystery Gift" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="epn">EP 02</span></div><h4>Mystery Gift</h4><p>Threat Detected · YouTube</p></a>
+<a class="ep reveal" href="https://www.youtube.com/watch?v=32ampoadU3s" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-zan3.webp" alt="ZAN Ki Duniya EP 03 Bully Boys" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="epn">EP 03</span></div><h4>Bully Boys</h4><p>Standing Up · YouTube</p></a>
+<a class="ep reveal" href="https://www.youtube.com/watch?v=xXZ-Sjh0WLk" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-zan4.webp" alt="ZAN Ki Duniya EP 04 ZAN vs Drone" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="epn">EP 04</span></div><h4>ZAN vs Drone</h4><p>First Real Threat · YouTube</p></a>
+<a class="ep reveal" href="https://www.youtube.com/watch?v=8CJvJ98kmeA" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-zan5.webp" alt="ZAN Ki Duniya EP 05 Camping Bear Attack" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="epn">EP 05</span></div><h4>Camping Bear Attack</h4><p>Robo Bear Arc · YouTube</p></a>
+<a class="ep reveal" href="https://www.behance.net/gallery/254511317/ZAN-Episode-6" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-zan6.webp" alt="ZAN Ki Duniya EP 06 Training" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="epn">EP 06</span></div><h4>Training</h4><p>Level Up · Behance</p></a>
+<a class="ep reveal" href="https://www.behance.net/gallery/254510929/Zan-Episode-7" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-zan7.webp" alt="ZAN Ki Duniya EP 07 Secret of Nova Stone" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="epn">EP 07</span></div><h4>Secret of Nova Stone</h4><p>The newest chapter · Behance</p></a>
+<a class="ep reveal" href="https://www.behance.net/gallery/253051465/Zan-The-Camping-Bear-Arc-3D-AI-Animation" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-zanarc.webp" alt="ZAN Ki Duniya ARC The Camping Bear Arc" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="epn">ARC</span></div><h4>The Camping Bear Arc</h4><p>3D AI production breakdown · Behance</p></a>
+    </div>
+
+    <div class="sub-head reveal">
+      <h3>Bazm e Tajalli<small>Historical and Islamic storytelling channel</small></h3>
+      <a href="https://www.youtube.com/@BazmeTajalli" target="_blank" rel="noopener">Visit channel <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="grid">
+<a class="card reveal" href="https://www.youtube.com/watch?v=AMOBd-tXTuo" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-tariq.webp" alt="Tariq Bin Ziyad" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Bazm e Tajalli</span><h3>Tariq Bin Ziyad</h3><span class="src">Historical retelling <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=dP0qlYluR-Q" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-tipu.webp" alt="Tipu Sultan" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Bazm e Tajalli</span><h3>Tipu Sultan</h3><span class="src">Historical retelling <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=weMZYcKw5ek" target="_blank" rel="noopener"><div class="thumb"><img src="img/s-abraha.webp" alt="Abraha" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Bazm e Tajalli</span><h3>Abraha</h3><span class="src">Islamic storytelling <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+    </div>
+  </section>
+
+  <section class="block" id="reels">
+    <div class="sec-head reveal">
+      <div><span class="num">03 — REELS</span><h2>Reels &amp;<br>short-form ads</h2></div>
+      <p>Vertical 9:16 ads built for Instagram, TikTok and YouTube Shorts. Hook in the first second, product front and centre.</p>
+    </div>
+    <div class="reels">
+<a class="reel reveal" href="https://youtube.com/shorts/a5jQK2R0cCo" target="_blank" rel="noopener"><img src="img/r-darc2.webp" alt="Darc Perfume Ad reel" loading="lazy"><div class="reel-shade"></div><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><div class="reel-copy"><span class="brand">Darc</span><h4>Perfume Ad</h4></div></a>
+<a class="reel reveal" href="https://youtube.com/shorts/iqk3aAeDZSI" target="_blank" rel="noopener"><img src="img/r-proone.webp" alt="Proone Fuel Maximizer Reel reel" loading="lazy"><div class="reel-shade"></div><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><div class="reel-copy"><span class="brand">Proone</span><h4>Fuel Maximizer Reel</h4></div></a>
+<a class="reel reveal" href="https://youtube.com/shorts/_sdTVS5qosU" target="_blank" rel="noopener"><img src="img/r-darc1.webp" alt="Darc Old Money Perfume reel" loading="lazy"><div class="reel-shade"></div><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><div class="reel-copy"><span class="brand">Darc</span><h4>Old Money Perfume</h4></div></a>
+<a class="reel reveal" href="https://youtube.com/shorts/Ia1f9A2-uQQ" target="_blank" rel="noopener"><img src="img/r-clothing.webp" alt="Clothing Brand AI Fashion Shot reel" loading="lazy"><div class="reel-shade"></div><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><div class="reel-copy"><span class="brand">Clothing Brand</span><h4>AI Fashion Shot</h4></div></a>
+<a class="reel reveal" href="https://youtube.com/shorts/xr3Rkq4FWWY" target="_blank" rel="noopener"><img src="img/r-bbq.webp" alt="Ahmed Foods Smokey BBQ Sauce reel" loading="lazy"><div class="reel-shade"></div><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><div class="reel-copy"><span class="brand">Ahmed Foods</span><h4>Smokey BBQ Sauce</h4></div></a>
+<a class="reel reveal" href="https://youtube.com/shorts/qaDBe5WVDhc" target="_blank" rel="noopener"><img src="img/r-padel.webp" alt="Padel Fix Padel Court Reel reel" loading="lazy"><div class="reel-shade"></div><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><div class="reel-copy"><span class="brand">Padel Fix</span><h4>Padel Court Reel</h4></div></a>
+<a class="reel reveal" href="https://www.youtube.com/shorts/gMG5N-NYGQA" target="_blank" rel="noopener"><img src="img/r-noor.webp" alt="Faysal Bank Noor Card DVC reel" loading="lazy"><div class="reel-shade"></div><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><div class="reel-copy"><span class="brand">Faysal Bank</span><h4>Noor Card DVC</h4></div></a>
+    </div>
+  </section>
+
+  <section class="block" id="music">
+    <div class="sec-head reveal">
+      <div><span class="num">04 — MUSIC VIDEOS</span><h2>AI music<br>videos</h2></div>
+      <p>Music video production for the Gatay Chalo platform, from visual concept to final cut.</p>
+    </div>
+    <div class="grid">
+<a class="card reveal" href="https://www.youtube.com/watch?v=IssY7NND-mM" target="_blank" rel="noopener"><div class="thumb"><img src="img/m-mubashir.webp" alt="Kamal-e-Ishq by Mubashir Hassan" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Mubashir Hassan</span><h3>Kamal-e-Ishq</h3><span class="src">Gatay Chalo · YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=_HiU32KUxpI" target="_blank" rel="noopener"><div class="thumb"><img src="img/m-shabab.webp" alt="Urta Phiroon by Shabab Ali" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Shabab Ali</span><h3>Urta Phiroon</h3><span class="src">Gatay Chalo · YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=cXQFCsTaAYY" target="_blank" rel="noopener"><div class="thumb"><img src="img/m-ali.webp" alt="Mat Ek Awara by Syed Ali Asad Zaidi" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Syed Ali Asad Zaidi</span><h3>Mat Ek Awara</h3><span class="src">Gatay Chalo · YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=MDinSNHLWYo" target="_blank" rel="noopener"><div class="thumb"><img src="img/m-zainab.webp" alt="Mat Jao by Zainab Aqeel" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Zainab Aqeel</span><h3>Mat Jao</h3><span class="src">Gatay Chalo · YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=mAP_bsiXgh4" target="_blank" rel="noopener"><div class="thumb"><img src="img/m-haidar.webp" alt="Khuliq Bhi Tum by Haidar Ali" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Haidar Ali</span><h3>Khuliq Bhi Tum</h3><span class="src">Gatay Chalo · YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<a class="card reveal" href="https://www.youtube.com/watch?v=mNIUByNxGE0" target="_blank" rel="noopener"><div class="thumb"><img src="img/m-mix.webp" alt="Mix of 5 Singers by Special edition" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><div class="meta"><span class="brand">Special edition</span><h3>Mix of 5 Singers</h3><span class="src">Gatay Chalo · YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+    </div>
+  </section>
+
+  <section class="block" id="more">
+    <div class="sec-head reveal">
+      <div><span class="num">05 — AI &amp; 3D</span><h2>ArchViz, avatars<br>&amp; AI imagery</h2></div>
+      <p>Architectural visualisation for real estate, cloned-voice human avatars, AI fashion photography and 2D vector animation.</p>
+    </div>
+    <div class="bento">
+<a class="tile wide reveal" href="https://youtu.be/oog2uLFbBUE" target="_blank" rel="noopener"><img src="img/a-samrina.webp" alt="Samrina Eminence Tower" loading="lazy"><div class="tile-shade"></div><div class="tile-copy"><h4>Samrina Eminence Tower</h4><p>AI architectural visualisation · YouTube <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></a>
+<a class="tile tall reveal" href="https://www.behance.net/gallery/248315269/AI-Fashion-Photography-Clothes-Brand-Shoot-Models" target="_blank" rel="noopener"><img src="img/a-fashion.webp" alt="AI Fashion Photography" loading="lazy"><div class="tile-shade"></div><div class="tile-copy"><h4>AI Fashion Photography</h4><p>Clothing brand shoot models · Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></a>
+<a class="tile  reveal" href="https://www.behance.net/gallery/248524423/Luckyone-Appartments-3D-Animation" target="_blank" rel="noopener"><img src="img/a-lucky.webp" alt="Luckyone Apartments" loading="lazy"><div class="tile-shade"></div><div class="tile-copy"><h4>Luckyone Apartments</h4><p>3D architectural animation · Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></a>
+<a class="tile  reveal" href="https://www.behance.net/gallery/249113157/Ai-real-human-AVATAR-with-real-cloned-voice" target="_blank" rel="noopener"><img src="img/a-avatar.webp" alt="AI Real Human Avatar" loading="lazy"><div class="tile-shade"></div><div class="tile-copy"><h4>AI Real Human Avatar</h4><p>With real cloned voice · Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></a>
+<a class="tile w2 pos-top reveal" href="https://www.behance.net/gallery/248720035/realism-content-just-for-fun" target="_blank" rel="noopener"><img src="img/a-real.webp" alt="Photorealism Content" loading="lazy"><div class="tile-shade"></div><div class="tile-copy"><h4>Photorealism Content</h4><p>Creative experiments · Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></a>
+<a class="tile w2 pos-right reveal" href="https://www.behance.net/gallery/248310977/2D-Vector-Cartoon-Animation-by-AI" target="_blank" rel="noopener"><img src="img/a-vector.webp" alt="2D Vector Cartoon Animation" loading="lazy"><div class="tile-shade"></div><div class="tile-copy"><h4>2D Vector Cartoon Animation</h4><p>AI-assisted 2D pipeline demo · Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></p></div></a>
+    </div>
+  </section>
+
+  <section class="block" id="process">
+    <div class="sec-head reveal">
+      <div><span class="num">06 — HOW I WORK</span><h2>One person,<br>full production</h2></div>
+      <p>Every project above was produced end to end, so the story, look and sound stay consistent from the first frame to the last.</p>
+    </div>
+    <div class="process">
+      <div class="step reveal"><b>01</b><h4>Concept &amp; script</h4><p>Story, beats, dialogue and Urdu voice direction built around the brand message.</p></div>
+      <div class="step reveal"><b>02</b><h4>Characters &amp; design</h4><p>Character sheets, props and wardrobe locked for continuity across every shot and episode.</p></div>
+      <div class="step reveal"><b>03</b><h4>Animation &amp; VFX</h4><p>Photoreal and 3D image-to-video, camera moves and effects that hold up on big screens.</p></div>
+      <div class="step reveal"><b>04</b><h4>Voice, sound &amp; post</h4><p>Voiceover, SFX, music, edit, colour grade and delivery in every format you need.</p></div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="hero-glow"></div>
+  <div class="wrap reveal">
+    <span class="num">LET'S WORK TOGETHER</span>
+    <h2>Have a story?<br><span>Let's film it.</span></h2>
+    <p>Commercials, AI drama, animated series, reels and music videos. Tell me about your brand and I will take it from idea to final cut.</p>
+    <div class="mail"><code>asadsaghir667@gmail.com</code><button class="btn" type="button" id="copy">Copy email</button></div>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/asad-saghir-197924216/" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.behance.net/gallery/254772085/Salauddin-AI-generated-realistic-Drama-EP-1" target="_blank" rel="noopener">Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.youtube.com/@smartalmonds" target="_blank" rel="noopener">ZAN Ki Duniya <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.youtube.com/@BazmeTajalli" target="_blank" rel="noopener">Bazm e Tajalli <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.youtube.com/@gataychalo" target="_blank" rel="noopener">Gatay Chalo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap"><footer><span>© 2026 Asad Saghir</span><span>AI Filmmaker · Pakistan</span></footer></div>
+</section>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const secs=[...document.querySelectorAll('section.block')],links=[...document.querySelectorAll('.links a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>so.observe(s));
+const row=document.getElementById('zanrow');
+document.querySelectorAll('.row-hint button').forEach(b=>b.addEventListener('click',()=>row.scrollBy({left:row.clientWidth*.8*b.dataset.dir,behavior:'smooth'})));
+document.getElementById('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('asadsaghir667@gmail.com');b.textContent='Copied ✓'}catch(_){b.textContent='Select & copy above'}setTimeout(()=>b.textContent='Copy email',2200)});
+</script>
+</body>
+</html>
