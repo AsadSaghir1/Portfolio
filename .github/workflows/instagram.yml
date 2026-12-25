@@ -1,0 +1,25 @@
+name: Instagram posts
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: instagram
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 ig/post.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Save what was posted
+        run: |
+          git diff --quiet ig/queue.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mark Instagram post as published" ig/queue.json
+          git pull --rebase
+          git push
